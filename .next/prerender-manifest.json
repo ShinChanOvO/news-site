@@ -1,0 +1,79 @@
+{
+  "version": 4,
+  "routes": {
+    "/": {
+      "initialRevalidateSeconds": false,
+      "srcRoute": null,
+      "dataRoute": "/_next/data/2wwlMjwelTV6kDs1IWMmF/index.json",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/article/ai-summit-abu-dhabi": {
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/article/[slug]",
+      "dataRoute": "/_next/data/2wwlMjwelTV6kDs1IWMmF/article/ai-summit-abu-dhabi.json",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/article/dubai-infrastructure-2026": {
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/article/[slug]",
+      "dataRoute": "/_next/data/2wwlMjwelTV6kDs1IWMmF/article/dubai-infrastructure-2026.json",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/article/moon-sighting-ramadan": {
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/article/[slug]",
+      "dataRoute": "/_next/data/2wwlMjwelTV6kDs1IWMmF/article/moon-sighting-ramadan.json",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    }
+  },
+  "dynamicRoutes": {
+    "/article/[slug]": {
+      "routeRegex": "^/article/([^/]+?)(?:/)?$",
+      "dataRoute": "/_next/data/2wwlMjwelTV6kDs1IWMmF/article/[slug].json",
+      "fallback": false,
+      "dataRouteRegex": "^/_next/data/2wwlMjwelTV6kDs1IWMmF/article/([^/]+?)\\.json$",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    }
+  },
+  "notFoundRoutes": [],
+  "preview": {
+    "previewModeId": "06aea80226ec3e983c4874c62ac9e45f",
+    "previewModeSigningKey": "a675fd6aa4df9ac78f5a5d011d79e1813d1d08f58993ca8f056e20b83c8b0894",
+    "previewModeEncryptionKey": "0b9b93937751dda80f4635cce51b0c8767ad30f1d9f2355374f2fd4372cf5b26"
+  }
+}
